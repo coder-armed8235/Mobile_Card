@@ -1,0 +1,28 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.container{
+padding: 10px;
+background-color: black;
+}
+
+.card{
+    display: flex;
+    padding: 10px;
+    border: 1px solid black;
+    margin: 10px;
+    background-color: rgb(27, 26, 26);
+    color: white;
+    border-radius: 10px;
+    justify-content: space-evenly;
+    cursor: pointer;
+    align-items: center;
+    
+}
+.textDeco{
+    text-decoration: line-through;
+    color: gray;
+}
